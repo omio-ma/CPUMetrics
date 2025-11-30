@@ -1,0 +1,81 @@
+================================================================================
+  CPUMetrics - Installation Instructions
+================================================================================
+
+QUICK INSTALL (Recommended)
+----------------------------
+
+1. Right-click on PowerShell and select "Run as Administrator"
+
+2. Navigate to this folder:
+   cd "path\to\CPUMetrics"
+
+3. Run the installer:
+   .\install.ps1
+
+4. Open a NEW PowerShell window (normal user, not admin) and type:
+   CPUMetrics
+
+That's it! CPUMetrics is now installed and ready to use.
+
+
+WHAT THE INSTALLER DOES
+------------------------
+
+- Copies CPUMetrics.exe to C:\Program Files\CPUMetrics
+- Adds that folder to your system PATH
+- Creates an uninstaller script
+
+
+MANUAL INSTALLATION (Advanced Users)
+-------------------------------------
+
+If you prefer not to use the installer:
+
+1. Copy the 'publish' folder contents to your preferred location
+
+2. Add that location to your system PATH:
+   - Open System Properties → Environment Variables
+   - Edit the "Path" variable under System Variables
+   - Add your chosen directory
+
+3. Open a new terminal and run: CPUMetrics
+
+
+UNINSTALLATION
+--------------
+
+If you used the installer, run as Administrator:
+  C:\Program Files\CPUMetrics\uninstall.ps1
+
+If you installed manually:
+  - Remove the installation directory
+  - Remove the directory from system PATH
+
+
+TROUBLESHOOTING
+---------------
+
+Problem: "CPUMetrics is not recognized"
+Solution:
+  - Open a NEW terminal window (PATH changes require new session)
+  - Verify installation with: where.exe CPUMetrics
+
+Problem: "Access Denied" during installation
+Solution:
+  - Make sure you're running PowerShell as Administrator
+  - Right-click PowerShell → "Run as Administrator"
+
+Problem: Script execution is disabled
+Solution:
+  Run this in PowerShell (as Administrator):
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+
+CONTACT & SUPPORT
+-----------------
+
+This is a simple utility tool for monitoring system resources.
+No warranty or support is provided.
+
+================================================================================
